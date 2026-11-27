@@ -38,7 +38,8 @@
         85633241,
         102191581,
         1746652101,
-        1746652171
+        1746652171,
+        9895094863
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -52,11 +53,12 @@
             "country_id":85633241,
             "county_id":1746652101,
             "locality_id":9895092910,
+            "macroregion_id":9895094863,
             "region_id":1746652171
         }
     ],
     "wof:id":9895092910,
-    "wof:lastmodified":1795747242,
+    "wof:lastmodified":1795802633,
     "wof:name":"Tallaght",
     "wof:parent_id":1746652101,
     "wof:placetype":"locality",
