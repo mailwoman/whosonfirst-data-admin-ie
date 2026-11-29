@@ -9,7 +9,20 @@
     "geom:bbox":"-6.28278,53.30056,-6.28278,53.30056",
     "geom:latitude":53.30056,
     "geom:longitude":-6.28278,
+    "gn:admin1_code":"L",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Rathfarnham",
+    "gn:country_code":"IE",
+    "gn:dem":49,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2961911,
+    "gn:latitude":53.30056,
+    "gn:longitude":-6.28278,
+    "gn:modification_date":"2022-03-24",
+    "gn:name":"Rathfarnham",
     "gn:population":17333,
+    "gn:timezone":"Europe/Dublin",
     "iso:country":"IE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1746652101 (South Dublin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2961911: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2961911"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092911,
-    "wof:lastmodified":1795747242,
+    "wof:lastmodified":1795932588,
     "wof:name":"Rathfarnham",
     "wof:parent_id":1746652101,
     "wof:placetype":"locality",
