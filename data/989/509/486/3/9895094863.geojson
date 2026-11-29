@@ -9,6 +9,18 @@
     "geom:bbox":"-8.083874,52.109216,-5.996278,54.113951",
     "geom:latitude":53.136134,
     "geom:longitude":-6.968661,
+    "gn:admin1_code":"L",
+    "gn:asciiname":"Leinster",
+    "gn:country_code":"IE",
+    "gn:dem":78,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521314,
+    "gn:latitude":53.16667,
+    "gn:longitude":-7.02121,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Leinster",
+    "gn:timezone":"Europe/Dublin",
     "iso:country":"IE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Wexford (85684967), Carlow (85684975), Kilkenny (85684979), Wicklow (85684999), Laois (85685005), Kildare (85685025), Offaly (85685041), Westmeath (85685075), Meath (85685081), Louth (85685087), Longford (85685091), Dublin (1746652171). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 26 records, at least 99 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7521314: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7521314"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094863,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1795932588,
     "wof:name":"Leinster",
     "wof:parent_id":85633241,
     "wof:placetype":"macroregion",

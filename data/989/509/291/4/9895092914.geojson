@@ -9,7 +9,20 @@
     "geom:bbox":"-8.58333,51.88333,-8.58333,51.88333",
     "geom:latitude":51.88333,
     "geom:longitude":-8.58333,
+    "gn:admin1_code":"M",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Ballincollig",
+    "gn:country_code":"IE",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2966749,
+    "gn:latitude":51.88333,
+    "gn:longitude":-8.58333,
+    "gn:modification_date":"2022-01-29",
+    "gn:name":"Ballincollig",
     "gn:population":18621,
+    "gn:timezone":"Europe/Dublin",
     "iso:country":"IE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1746652153 (Cork), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2966749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2966749"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092914,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1795932588,
     "wof:name":"Ballincollig",
     "wof:parent_id":1746652153,
     "wof:placetype":"locality",
