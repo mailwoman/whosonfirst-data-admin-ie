@@ -27,6 +27,12 @@
     "lbl:bbox":"-8.97,53.73,-8.93,53.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922802924512: \"57eb990c-282a-49c8-a1dd-b5e90923456e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2966325
+        "gn:id":2966325,
+        "ovtr:id":"57eb990c-282a-49c8-a1dd-b5e90923456e"
     },
     "wof:country":"IE",
     "wof:geomhash":"e746217849f922437e58af25420c7264",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310436677,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barnycarroll",
     "wof:parent_id":1746652125,
     "wof:placetype":"locality",

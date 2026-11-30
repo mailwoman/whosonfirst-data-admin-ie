@@ -16,6 +16,12 @@
     "lbl:longitude":-9.564194,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479640048052: \"6e0d1f2e-03e0-49d5-bb28-dd6ac8f80736\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":562191,
+        "ovtr:id":"6e0d1f2e-03e0-49d5-bb28-dd6ac8f80736",
         "qs_pg:id":1327428,
         "wd:id":"Q4422507"
     },
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1125868871,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Screeb",
     "wof:parent_id":1746652111,
     "wof:placetype":"locality",

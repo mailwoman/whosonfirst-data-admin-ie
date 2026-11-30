@@ -13,6 +13,12 @@
     "iso:country":"IE",
     "lbl:latitude":55.118003,
     "lbl:longitude":-8.137218,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758111894074: \"6d174746-7381-49c1-8846-f6bf21d6c294\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":55.118003,
     "mps:longitude":-8.137218,
     "mz:hierarchy_label":1,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "ie-gov:id":33051
+        "ie-gov:id":33051,
+        "ovtr:id":"6d174746-7381-49c1-8846-f6bf21d6c294"
     },
     "wof:country":"IE",
     "wof:created":1637371169,
@@ -62,7 +69,7 @@
         "eng",
         "gle"
     ],
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gort An Choirce",
     "wof:parent_id":1746652121,
     "wof:placetype":"locality",

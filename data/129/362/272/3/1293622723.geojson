@@ -27,6 +27,12 @@
     "lbl:bbox":"-9.39958,52.31114,-9.35958,52.35114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628340139919: \"d0b6e653-463f-4cb3-86af-073dc3aae94d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7870936
+        "gn:id":7870936,
+        "ovtr:id":"d0b6e653-463f-4cb3-86af-073dc3aae94d"
     },
     "wof:country":"IE",
     "wof:geomhash":"de9293e61fc79b81eead8074ddc58bf4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293622723,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Knocknagoshel",
     "wof:parent_id":1746652145,
     "wof:placetype":"locality",

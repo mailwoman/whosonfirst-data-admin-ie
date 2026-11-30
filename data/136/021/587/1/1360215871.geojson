@@ -27,6 +27,12 @@
     "lbl:bbox":"-7.13667,55.13,-7.09667,55.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307798602868: \"696a229f-7562-49b0-ad4d-e496b52a7daf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2961856
+        "gn:id":2961856,
+        "ovtr:id":"696a229f-7562-49b0-ad4d-e496b52a7daf"
     },
     "wof:country":"IE",
     "wof:geomhash":"80cc2e2e56e6534c205b7fbfb12d13aa",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360215871,
-    "wof:lastmodified":1566680081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Red Castle",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

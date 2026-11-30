@@ -27,6 +27,12 @@
     "lbl:bbox":"-6.68278,53.38833,-6.64278,53.42833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511476732914: \"6bf34226-0aae-442d-8105-7421d265a40c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3314879
+        "gn:id":3314879,
+        "ovtr:id":"6bf34226-0aae-442d-8105-7421d265a40c"
     },
     "wof:country":"IE",
     "wof:geomhash":"06d5ce1e2924e5a415d21306219ec8b3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1210047901,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Knockpatulla",
     "wof:parent_id":1746652099,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-7.76889,52.32778,-7.72889,52.36778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725383903119: \"8d61241d-6196-4514-a091-0bee51ebe567\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3301497
+        "gn:id":3301497,
+        "ovtr:id":"8d61241d-6196-4514-a091-0bee51ebe567"
     },
     "wof:country":"IE",
     "wof:geomhash":"6e485fd3373eb9b1b3cfec40e1234bdc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243002191,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Martfield",
     "wof:parent_id":1746652157,
     "wof:placetype":"locality",

@@ -27,6 +27,63 @@
     "lbl:bbox":"-7.27,53.00028,-7.23,53.04028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:ces_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:dan_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:fin_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:fra_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:hun_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:jav_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:nor_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:pol_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:slk_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:swe_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        },
+        {
+            "citation":"GeoNames row 3315420: \"3315420 | Derry | alternatenames (empty) | 53.02028 | -7.25 | P | PPLL | IE | population 0\"",
+            "property":"name:szl_x_preferred",
+            "url":"https://www.geonames.org/3315420"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,17 +111,11 @@
     "name:ceb_x_preferred":[
         "Derry"
     ],
-    "name:ces_x_preferred":[
-        "Londonderry"
-    ],
     "name:cor_x_preferred":[
         "Ker Dherow"
     ],
     "name:cym_x_preferred":[
         "Derry"
-    ],
-    "name:dan_x_preferred":[
-        "Londonderry"
     ],
     "name:deu_x_preferred":[
         "Derry"
@@ -80,12 +131,6 @@
     ],
     "name:fas_x_preferred":[
         "\u062f\u0631\u06cc"
-    ],
-    "name:fin_x_preferred":[
-        "Londonderry"
-    ],
-    "name:fra_x_preferred":[
-        "Londonderry"
     ],
     "name:fry_x_preferred":[
         "Derry"
@@ -105,9 +150,6 @@
     "name:heb_x_preferred":[
         "\u05d3\u05e8\u05d9"
     ],
-    "name:hun_x_preferred":[
-        "Londonderry"
-    ],
     "name:ile_x_preferred":[
         "Derry"
     ],
@@ -116,9 +158,6 @@
     ],
     "name:ita_x_preferred":[
         "Derry"
-    ],
-    "name:jav_x_preferred":[
-        "Londonderry"
     ],
     "name:jpn_x_preferred":[
         "\u30ed\u30f3\u30c9\u30f3\u30c7\u30ea\u30fc"
@@ -141,9 +180,6 @@
     "name:nno_x_preferred":[
         "Derry"
     ],
-    "name:nor_x_preferred":[
-        "Londonderry"
-    ],
     "name:oci_x_preferred":[
         "Derry"
     ],
@@ -152,9 +188,6 @@
     ],
     "name:pnb_x_preferred":[
         "\u0688\u06cc\u0631\u06cc"
-    ],
-    "name:pol_x_preferred":[
-        "Londonderry"
     ],
     "name:por_x_preferred":[
         "Derry"
@@ -165,9 +198,6 @@
     "name:sco_x_preferred":[
         "Lunnonderry"
     ],
-    "name:slk_x_preferred":[
-        "Londonderry"
-    ],
     "name:slv_x_preferred":[
         "Derry"
     ],
@@ -176,12 +206,6 @@
     ],
     "name:srp_x_preferred":[
         "\u0414\u0435\u0440\u0438"
-    ],
-    "name:swe_x_preferred":[
-        "Londonderry"
-    ],
-    "name:szl_x_preferred":[
-        "Londonderry"
     ],
     "name:tat_x_preferred":[
         "\u0414\u0435\u0440\u0440\u0438"
@@ -238,7 +262,7 @@
         }
     ],
     "wof:id":1276152007,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derry",
     "wof:parent_id":1746652089,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-7.75556,53.38139,-7.71556,53.42139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088061052760: \"7411bfa5-fc5c-42ce-8d1f-7f10019bc997\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2966472
+        "gn:id":2966472,
+        "ovtr:id":"7411bfa5-fc5c-42ce-8d1f-7f10019bc997"
     },
     "wof:country":"IE",
     "wof:geomhash":"2c5133f04dca5b0c48ec61a9843b3bc9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209139971,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ballynagarbry",
     "wof:parent_id":1746652097,
     "wof:placetype":"locality",

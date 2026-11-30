@@ -27,6 +27,12 @@
     "lbl:bbox":"-6.82917,53.83,-6.78917,53.87",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556756762060: \"29b30c07-e40e-4c8b-9d2f-75ed6c7349b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2963279
+        "gn:id":2963279,
+        "ovtr:id":"29b30c07-e40e-4c8b-9d2f-75ed6c7349b1"
     },
     "wof:country":"IE",
     "wof:geomhash":"d625c79e6dffa54a51e76b00946712ad",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259520519,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilmainham Wood",
     "wof:parent_id":1746652099,
     "wof:placetype":"locality",

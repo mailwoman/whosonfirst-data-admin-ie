@@ -16,6 +16,12 @@
     "lbl:longitude":-6.561391,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248329006593: \"5aaa62f2-c214-4232-bb5c-dcf8237c3107\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":29387556,
+        "ovtr:id":"5aaa62f2-c214-4232-bb5c-dcf8237c3107",
         "qs_pg:id":996392
     },
     "wof:country":"IE",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1125988267,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arclough",
     "wof:parent_id":1746652119,
     "wof:placetype":"locality",

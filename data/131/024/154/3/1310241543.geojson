@@ -27,6 +27,12 @@
     "lbl:bbox":"-7.73667,53.58,-7.69667,53.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969021556932: \"c5b93d4d-992b-4603-ac36-a9b9dbb77a12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2961289,
+        "ovtr:id":"c5b93d4d-992b-4603-ac36-a9b9dbb77a12",
         "wk:page":"Taghshinny"
     },
     "wof:country":"IE",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310241543,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taghshinny",
     "wof:parent_id":1746652103,
     "wof:placetype":"locality",

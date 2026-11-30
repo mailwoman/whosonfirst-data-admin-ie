@@ -16,6 +16,28 @@
     "lbl:longitude":-6.293676,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101751737 name=The city of a thousand and one colored doors language=eng privateuse=colloquial: \"These rows are slogans and nicknames (Anna Livia Plurabelle is a character in Finnegans Wake), descriptions rather than names of the city.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751737 name=The Silicon Valley of Europe language=eng privateuse=colloquial: \"These rows are slogans and nicknames (Anna Livia Plurabelle is a character in Finnegans Wake), descriptions rather than names of the city.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751737 name=Dirty Dublin language=eng privateuse=colloquial: \"These rows are slogans and nicknames (Anna Livia Plurabelle is a character in Finnegans Wake), descriptions rather than names of the city.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751737 name=Anna Livia Plurabelle language=eng privateuse=colloquial: \"These rows are slogans and nicknames (Anna Livia Plurabelle is a character in Finnegans Wake), descriptions rather than names of the city.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751737 name=The Fair City language=eng privateuse=colloquial: \"These rows are slogans and nicknames (Anna Livia Plurabelle is a character in Finnegans Wake), descriptions rather than names of the city.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":53.340305,
     "mps:longitude":-6.293676,
     "mz:hierarchy_label":1,
@@ -167,13 +189,6 @@
     ],
     "name:eng_gb_x_preferred":[
         "Dublin"
-    ],
-    "name:eng_x_colloquial":[
-        "The Fair City",
-        "The city of a thousand and one colored doors",
-        "The Silicon Valley of Europe",
-        "Dirty Dublin",
-        "Anna Livia Plurabelle"
     ],
     "name:eng_x_preferred":[
         "Dublin"
@@ -855,7 +870,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Dublin",
     "wof:parent_id":-4,

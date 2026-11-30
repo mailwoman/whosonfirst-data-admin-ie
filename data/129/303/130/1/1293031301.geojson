@@ -28,6 +28,12 @@
     "iso:country":"IE",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667347315409: \"5d05ed08-2302-4a68-9e89-fcdda2504790\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2966641
+        "gn:id":2966641,
+        "ovtr:id":"5d05ed08-2302-4a68-9e89-fcdda2504790"
     },
     "wof:country":"IE",
     "wof:geom_alt":[
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293031301,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ballycolla",
     "wof:parent_id":1746652089,
     "wof:placetype":"locality",

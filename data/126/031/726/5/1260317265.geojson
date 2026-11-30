@@ -27,6 +27,12 @@
     "lbl:bbox":"-7.16867,54.27439,-7.12867,54.31439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315390045914: \"b34b9385-3cc3-4076-82d9-8d7a2fb975ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,6 +50,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7870971,
+        "ovtr:id":"b34b9385-3cc3-4076-82d9-8d7a2fb975ae",
         "wk:page":"Knockatallon"
     },
     "wof:country":"IE",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260317265,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Knockatallon",
     "wof:parent_id":1746652127,
     "wof:placetype":"locality",

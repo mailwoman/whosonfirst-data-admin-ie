@@ -12,6 +12,13 @@
     "iso:country":"IE",
     "lbl:latitude":53.177964,
     "lbl:longitude":-6.80478,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2962290: \"Droichead Nua\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2962290"
+        }
+    ],
     "mps:latitude":53.177964,
     "mps:longitude":-6.80478,
     "mz:hierarchy_label":1,
@@ -30,6 +37,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2962290,
         "ie-gov:id":6019
     },
     "wof:country":"IE",
@@ -54,7 +62,7 @@
         "eng",
         "gle"
     ],
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Newbridge",
     "wof:parent_id":1746652119,
     "wof:placetype":"locality",

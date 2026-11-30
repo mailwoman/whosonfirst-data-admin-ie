@@ -17,6 +17,12 @@
     "lbl:longitude":-8.20383,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100296825613: \"e2a64e0d-30a3-43cd-8fb5-d129e9a53afb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":52.865749,
     "mps:longitude":-8.20383,
     "mz:hierarchy_label":1,
@@ -173,6 +179,7 @@
     "wof:concordances":{
         "gn:id":2962304,
         "gp:id":559458,
+        "ovtr:id":"e2a64e0d-30a3-43cd-8fb5-d129e9a53afb",
         "qs_pg:id":1040400,
         "wd:id":"Q918372",
         "wk:page":"Nenagh"
@@ -194,7 +201,7 @@
         }
     ],
     "wof:id":101804771,
-    "wof:lastmodified":1795802633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nenagh",
     "wof:parent_id":1746652157,
     "wof:placetype":"locality",
